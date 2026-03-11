@@ -1,8 +1,26 @@
-let n = 5;
+// let n = 5;
 
-for(let i=0; i<n; i++) {
-    console.log("Hello, ", i);
-}
+// for(let i=0; i<n; i++) {
+//     console.log("Hello, ", i);
+// }
 
 
-console.log("Bye!");
+// console.log("Bye!");
+
+
+// console.log(process.argv)
+
+// let args = process.argv;
+
+// for(let i=2; i<args.length; i++) {
+//     console.log("Hello to ", args[i]);
+// }
+
+// let math = require("./math");
+
+// console.log(someValue);
+// console.log(math.g);
+
+const info = require("./fruits")
+
+console.log(info);
